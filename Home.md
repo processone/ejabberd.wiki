@@ -1,14 +1,14 @@
 We are constantly trying to improve ejabberd documentation and
-up-to-date to help you get a better idea on how to use
+keep it up-to-date to help you get a better idea on how to use
 [ejabberd](http://www.process-one.net/en/ejabberd), how to contribute
 and help the project.
 
 ## What is ejabberd ?
 
-ejabberd is an ubiquitous, massively scalable messaging server
+ejabberd is a ubiquitous, massively scalable messaging server
 supporting XMPP open standards.
 
-It has been use in the following industries to build large scale
+It has been used in the following industries to build large scale
 mission critical services:
 - Mobile messaging and VoIP
 - Social networks
@@ -38,8 +38,8 @@ The protocol is composed of:
 
 ## Contents
 
-This wiki on Github is mainly aiming at helping developers
-understanding ejabberd code and learn how to improve and customize the
+This wiki on Github is mainly aimed at helping developers
+understand ejabberd code and learn how to improve and customize the
 code on their own, and possibly become an ejabberd contributor.
 
 For managing and administering an ejabberd server, the extremely
